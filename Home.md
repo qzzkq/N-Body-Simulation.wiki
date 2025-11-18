@@ -28,4 +28,5 @@ https://en.wikipedia.org/wiki/Barnes–Hut_simulation
 ### Algorithm. CUDA
 https://iss.oden.utexas.edu/Publications/Papers/burtscher11.pdf
 https://www.cs.princeton.edu/courses/archive/fall03/cs126/assignments/barnes-hut.html
+https://docs.nvidia.com/cuda/cuda-c-programming-guide/
 
