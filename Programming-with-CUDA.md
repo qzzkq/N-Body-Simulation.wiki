@@ -19,4 +19,10 @@ When some program should be executed using GPU, it splitted on several threads a
 ### Programming<br>
 CUDA's software for parallel computations represents extensions for programming languages (C++ in out case)<br>
 
+The CUDA-program has several steps: 
+1. CPU copies its data into GPUs memory
+2. CPU manages parallel execution
+3. GPU performs parallel execution 
+4. CPU copies results into its memory
+
 https://docs.nvidia.com/cuda/cuda-c-programming-guide/# - this tutorial explains how to use CUDA's software in C++ 
