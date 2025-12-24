@@ -17,7 +17,7 @@
 ### Optimizing the solution
 
 - https://ru.stackoverflow.com/questions/136627/Какие-практичные-методики-оптимизации-кода-opengl-3d-движков-кроме-перечисленных?ysclid=mg6tsoq9eu894240011
-- https://youtu.be/nZHjD3cI-EU?si=TvqeLL8NP6l6h7vN (алгоритм реализации O(nlogn))
+- https://www.youtube.com/watch?v=tOlKLJ4WmSE (алгоритм реализации O(nlogn))
 - https://en.wikipedia.org/wiki/Barnes–Hut_simulation
 
 ### HDF5 format
