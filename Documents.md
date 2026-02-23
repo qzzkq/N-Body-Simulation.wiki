@@ -1,1 +1,1 @@
-- `SAD`: https://docs.google.com/document/d/1D7Bd23_TVqzAYTRMF-IxwEGKr1Mc3OTt/edit?usp=drive_link&ouid=113274179487402675308&rtpof=true&sd=true
+- `SAD`: https://clck.ru/3Rzq7j
