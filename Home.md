@@ -49,3 +49,9 @@ https://www.cs.cornell.edu/~bindel/class/cs3220-s12/notes/lec19.pdf
 RK4 Интегратор
 https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta_methods
 https://www.encyclopediaofmath.org/index.php?title=Runge-Kutta_method
+
+Yoshida интегратор
+https://www.sciencedirect.com/science/article/abs/pii/037596019190907P
+
+WHFast интегратор
+https://arxiv.org/abs/1506.01084
